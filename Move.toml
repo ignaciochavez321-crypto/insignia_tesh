@@ -1,0 +1,10 @@
+[package]
+name = "insignia_tesh"
+version = "0.0.1"
+edition = "2024.beta"
+
+[dependencies]
+
+
+[addresses]
+insignia_tesh = "0x0"
